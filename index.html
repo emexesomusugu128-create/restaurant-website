@@ -1,20 +1,20 @@
-
 <!DOCTYPE html>
-<html lang="en"></html>
-   
+<html lang="en">
+  
 <head>
-    <title>Omusugu Kitchen</title>
-    <meta name="description" content="Visit Omusugu Kitchen for delicious meals, fresh juices and refreshing drinks at affordable prices.">
+   <title>Omusugu Kitchen | Delicious Food and Drinks in Kenya</title>
+   <meta name="description" content="Discover Omusugu Kitchen in Kenya. Enjoy delicious chicken, chips, beef, fresh juice and refreshing drinks at affordable prices.">
    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
    <meta name="keywords" content="Omusugu Kitchen, restaurant, delicious food, chicken, chips, beef, fresh juice, drinks, Kenya">
    <meta name="author" content="Omusugu Kitchen">
    <link rel="icon" href="https://fav.farm/🍽️">
-   <meta property="og:title" content="Omusugu Kitchen">
+   <meta property="og:title" content="Omusugu Kitchen | Delicious Food in Kenya">
 
 <meta property="og:description" content="Enjoy delicious meals and refreshing drinks at Omusugu Kitchen.">
 
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600">
+<meta property="og:image:alt" content="Delicious food served at Omusugu Kitchen">
 <link rel="canonical" href="https://emexesomusugu128-create.github.io/restaurant-website/">
 
 
@@ -104,13 +104,27 @@ display: inline-block;
     transform: scale(1.05);
 }
 
-
 @media (max-width: 600px) {
     .menu {
         flex-direction: column;
         align-items: center;
     }
 
+    nav a {
+        margin: 5px;
+        padding: 12px;
+        font-size: 14px;
+    }
+    nav {
+    padding: 10px;
+}
+
+nav a {
+    display: inline-block;
+    margin: 5px;
+    padding: 12px;
+    font-size: 14px;
+}
     .food-card {
         width: 80%;
     }
@@ -152,6 +166,8 @@ nav a {
     margin: 15px;
     font-weight: bold;
     transition: 0.3s;
+    display: inline-block;
+padding: 10px;
 }
 
 nav a:hover {
@@ -159,10 +175,15 @@ nav a:hover {
     text-decoration: underline;
     transition: 0.3s;
 }
+nav a:focus {
+    outline: 3px solid orange;
+    outline-offset: 4px;
+}
 .food-card button {
     background-color: darkred;
     color: white;
-    padding: 10px 20px;
+    padding: 14px 22px;
+min-height: 44px;
     border: none;
     border-radius: 6px;
     cursor: pointer;
@@ -249,16 +270,21 @@ border: 2px solid darkred;
 </head>
 
 <body>
-   <nav>
+  
+   
+
+<nav>
     <a href="#home">Home</a>
     <a href="#menu">Menu</a>
     <a href="#drinks">Drinks</a>
     <a href="#hours">Opening Hours</a>
     <a href="#contact">Contact</a>
-</nav> 
+</nav>
+
+<main> 
 
 <p class="logo">🍽️ OMUSUGU KITCHEN</p>
-   <h1 id="home">Welcome to Omusugu Kitchen</h1>
+   <h1 id="home">Omusugu Kitchen – Delicious Food and Refreshing Drinks</h1>
     <p>Welcome to Omusugu Kitchen, where great taste meets fresh ingredients. Enjoy delicious meals and refreshing drinks prepared with care.</p>
 <p><strong>Fresh Food, Great Taste, Happy Customers!</strong></p>
 <section id="special-offer">
@@ -270,12 +296,15 @@ border: 2px solid darkred;
     <h2 id="menu">Explore Our Delicious Food Menu</h2>
    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600"
      alt="Fresh delicious food"
-     width="300">
+     width="300"
+     loading="lazy">
 <div class="menu">
 
     <div class="food-card">
         <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=400"
-     alt="Delicious chicken">
+     alt="Delicious chicken"
+     loading="lazy">
+
         <h3>Chicken</h3>
         <p>KSh 500</p>
         <p>Freshly prepared and delicious chicken.</p>
@@ -284,7 +313,8 @@ border: 2px solid darkred;
 
     <div class="food-card">
         <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400"
-     alt="Golden crispy chips">
+     alt="Golden crispy chips"
+     loading="lazy">
         <h3>Chips</h3>
         <p>KSh 200</p>
         <p>Golden, crispy and freshly prepared chips.</p>
@@ -293,7 +323,8 @@ border: 2px solid darkred;
 
     <div class="food-card">
         <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400"
-     alt="Delicious beef meal">
+     alt="Delicious beef meal"
+     loading="lazy">
         <h3>Beef</h3>
         <p>KSh 400</p>
         <p>Tender and tasty beef prepared fresh.</p>
@@ -304,12 +335,14 @@ border: 2px solid darkred;
     <h2 id="drinks">Refresh Yourself With Our Drinks</h2>
     <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600"
      alt="Refreshing drinks"
-     width="300">
+     width="300"
+     loading="lazy">
 <div class="menu">
 
     <div class="food-card">
         <img src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?w=400"
-     alt="Fresh fruit juice">
+     alt="Fresh fruit juice"
+     loading="lazy">
         <h3>Fresh Juice</h3>
         <p>KSh 150</p>
         <p>Fresh fruit juice, full of flavour.</p>
@@ -318,7 +351,8 @@ border: 2px solid darkred;
 
     <div class="food-card">
         <img src="https://images.unsplash.com/photo-1581636625402-29b2a704ef13?w=400"
-     alt="Cold refreshing soda">
+     alt="Cold refreshing soda"
+     loading="lazy">
         <h3>Soda</h3>
         <p>KSh 100</p>
         <p>Enjoy a cold and refreshing soda.</p>
@@ -327,7 +361,8 @@ border: 2px solid darkred;
 
     <div class="food-card">
         <img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?w=400"
-     alt="Mineral water bottle">
+     alt="Mineral water bottle"
+     loading="lazy">
         <h3>Mineral Water</h3>
         <p>KSh 80</p>
         <p>Clean and refreshing bottled mineral water.</p>
@@ -367,6 +402,8 @@ border: 2px solid darkred;
 <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
     Back to Top
 </button>
+
+</main>
 
 <footer>
    <p>&copy; 2026 Omusugu Kitchen. All Rights Reserved.</p>
